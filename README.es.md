@@ -1,8 +1,8 @@
 # GPT-6.3 Astra · ¿Qué horario es el correcto?
 
-[![Astra](guia/assets/banner-es.jpg)](https://inematds.github.io/astra63-produtividade/guia/es/)
+[![Astra](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra63-produtividade/guia/es/)
 
-[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guía](https://inematds.github.io/astra63-produtividade/guia/es/) · [Construir desde cero](PLAYBOOK.es.md) · [Abrir el kit en portugués](https://inematds.github.io/astra63-produtividade/kit/)
+[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guía](https://linnoff88-dev.github.io/arckhe-astra63-produtividade/guia/es/) · [Construir desde cero](PLAYBOOK.es.md) · [Abrir el kit en portugués](https://linnoff88-dev.github.io/arckhe-astra63-produtividade/kit/)
 
 Evita que tu grupo llegue a la hora equivocada o use el enlace de un grupo anterior. Revisa los avisos en el navegador o pega la solicitud en Astra.
 

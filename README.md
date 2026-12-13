@@ -1,8 +1,8 @@
 # GPT-6.3 Astra · Qual horário vale?
 
-[![Astra](guia/assets/banner.jpg)](https://inematds.github.io/astra63-produtividade/guia/)
+[![Astra](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra63-produtividade/guia/)
 
-[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guia](https://inematds.github.io/astra63-produtividade/guia/) · [Construir do zero](PLAYBOOK.md) · [Abrir o kit em português](https://inematds.github.io/astra63-produtividade/kit/)
+[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guia](https://linnoff88-dev.github.io/arckhe-astra63-produtividade/guia/) · [Construir do zero](PLAYBOOK.md) · [Abrir o kit em português](https://linnoff88-dev.github.io/arckhe-astra63-produtividade/kit/)
 
 Evite que sua turma chegue na hora errada ou use o link da turma antiga. Confira os avisos no navegador ou cole o pedido no Astra.
 

@@ -1,8 +1,8 @@
 # GPT-6.3 Astra · Which time is correct?
 
-[![Astra](guia/assets/banner-en.jpg)](https://inematds.github.io/astra63-produtividade/guia/en/)
+[![Astra](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra63-produtividade/guia/en/)
 
-[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guide](https://inematds.github.io/astra63-produtividade/guia/en/) · [Build from scratch](PLAYBOOK.en.md) · [Open the kit in Portuguese](https://inematds.github.io/astra63-produtividade/kit/)
+[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guide](https://linnoff88-dev.github.io/arckhe-astra63-produtividade/guia/en/) · [Build from scratch](PLAYBOOK.en.md) · [Open the kit in Portuguese](https://linnoff88-dev.github.io/arckhe-astra63-produtividade/kit/)
 
 Keep your class from showing up at the wrong time or using the link from a previous class. Check the announcements in your browser or paste the request into Astra.
 
